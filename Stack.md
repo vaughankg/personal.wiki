@@ -18,11 +18,12 @@ This is an architecture for a mobile + web app.
 ### GraphQL API
 
 ### Hosted: AWS Lambda
+[https://www.prisma.io/docs/guides/deployment/deploying-to-aws-lambda](https://www.prisma.io/docs/guides/deployment/deploying-to-aws-lambda)
 
 ### Deployment: Github actions
-
-[action](https://github.com/marketplace/actions/aws-lambda-deploy)
+[https://github.com/marketplace/actions/aws-lambda-deploy](https://github.com/marketplace/actions/aws-lambda-deploy)
 
 ### Data layer: Prisma
+[https://www.prisma.io/docs/getting-started/quickstart-typescript](https://www.prisma.io/docs/getting-started/quickstart-typescript)
 
 ### Postgresql
