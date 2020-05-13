@@ -9,6 +9,7 @@ Style guide: [https://github.com/airbnb/javascript](https://github.com/airbnb/ja
 Automatic node formatter: Prettier
 
 Linter: Eslint
+[https://itnext.io/how-to-setup-typescript-eslint-prettier-and-react-in-5-minutes-44cfe8af5081](https://itnext.io/how-to-setup-typescript-eslint-prettier-and-react-in-5-minutes-44cfe8af5081)
 
 ## The front end
 
