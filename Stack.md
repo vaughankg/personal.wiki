@@ -2,6 +2,14 @@
 
 This is an architecture for a mobile + web app.
 
+## Dev environment
+
+Style guide: [https://github.com/airbnb/javascript](https://github.com/airbnb/javascript)
+
+Automatic node formatter: Prettier
+
+Linter: Eslint
+
 ## The front end
 
 ### Deployment: Expo for native, CDN for web
