@@ -15,3 +15,7 @@ Alternate Nostril Breathing (ANB) Routine: 2 minutes ANB. Rest* 1 minute. 2 minu
 Slow breathing thought alternate nostrils. Relaxing. Calms the mind. Good for when you feel overwhelmed.
 
 [https://www.youtube.com/watch?v=8VwufJrUhic](https://www.youtube.com/watch?v=8VwufJrUhic)
+
+### Ujjayi Breathing
+
+[https://www.youtube.com/watch?v=IQrsJ-yZWV8](https://www.youtube.com/watch?v=IQrsJ-yZWV8)
