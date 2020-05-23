@@ -4,9 +4,13 @@
 
 Yogic coffee. Wakes you up, gives you energy. Not as hard as Wim Hof.
 
+Bhastrika / Bellows breathing (BB) Benefits: Good for energy. Routine: 3 sets of 20 BB. Rest* 30 seconds between sets
+
 [https://www.youtube.com/watch?v=DByVSR2fX0k&t=1s](https://www.youtube.com/watch?v=DByVSR2fX0k&t=1s)
 
 ### Alternate nostril breathing
+
+Alternate Nostril Breathing (ANB) Routine: 2 minutes ANB. Rest* 1 minute. 2 minutes ANB
 
 Slow breathing thought alternate nostrils. Relaxing. Calms the mind. Good for when you feel overwhelmed.
 
