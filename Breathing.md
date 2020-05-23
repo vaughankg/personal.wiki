@@ -19,3 +19,9 @@ Slow breathing thought alternate nostrils. Relaxing. Calms the mind. Good for wh
 ### Ujjayi Breathing
 
 [https://www.youtube.com/watch?v=IQrsJ-yZWV8](https://www.youtube.com/watch?v=IQrsJ-yZWV8)
+
+### Breath of fire
+
+Cleansing. Strengthens the diaphragm
+
+[https://www.youtube.com/watch?v=jbtLH-3DfLc](https://www.youtube.com/watch?v=jbtLH-3DfLc)
