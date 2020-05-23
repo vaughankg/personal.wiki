@@ -22,6 +22,7 @@ Slow breathing thought alternate nostrils. Relaxing. Calms the mind. Good for wh
 
 ### Breath of fire
 
-Cleansing. Strengthens the diaphragm
+Cleansing. Strengthens the diaphragm.
+Kapalabhati Pranayama, also known as Skull Shining Breath, is an energizing breathing practice that clears the lungs, the nasal passages, and the mind. ... Kapalabhati is tridoshically balancing
 
 [https://www.youtube.com/watch?v=jbtLH-3DfLc](https://www.youtube.com/watch?v=jbtLH-3DfLc)
